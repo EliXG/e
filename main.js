@@ -1,1 +1,1 @@
-window.location.href="http://gointerstellar.app"
+window.location.href="google.com"
